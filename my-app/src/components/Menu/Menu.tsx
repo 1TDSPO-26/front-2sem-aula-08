@@ -9,6 +9,6 @@ export default function Menu() {
                 <li><Link to="/conteudo">Conteudo</Link></li>
             </ul>
         </nav>
-    )
+    );
 }
 
