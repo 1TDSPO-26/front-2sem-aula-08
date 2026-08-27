@@ -7,6 +7,7 @@ import Home from './routes/Home/index.tsx'
 import EditarProdutos from './routes/EditarProdutos/index.tsx'
 import Produtos from './routes/Produtos/index.tsx'
 import Error from './routes/Error/index.tsx'
+import Conteudo from './routes/Conteudo/index.tsx'
 
 
 const router = createBrowserRouter([
@@ -19,6 +20,8 @@ const router = createBrowserRouter([
       path: "/editar-produtos/:id", element: <EditarProdutos />
     }, {
       path: "/produtos", element: <Produtos />
+    }, {
+      path: "/conteudo", element: <Conteudo />
     }]
   }
 ])

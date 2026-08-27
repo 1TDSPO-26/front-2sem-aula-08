@@ -8,7 +8,7 @@ import Rodape from './components/Rodape/Rodape'
 function App() {
 
   return (
-    <div>
+    <div className="flex flex-col w-screen h-screen justify-between">
       <Cabecalho />
       <Outlet/>
       <Rodape />

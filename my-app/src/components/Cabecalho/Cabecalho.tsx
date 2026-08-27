@@ -1,11 +1,11 @@
-import Botao from "../Botao/Botao"
+
+import Menu from "../Menu/Menu"
+
 
 function Cabecalho() {
   return (
     <header className="bg-amber-500 w-screen text-black flex justify-around">
-      <Botao/>
-        <h1 >Projeto React</h1>
-        <h2 >Autor: GB</h2>
+      <Menu/>
     </header>
   )
 }

@@ -2,7 +2,7 @@
 export default function Botao() {
   return (
     <>
-    <button onClick={()=>alert(`TEST`)}>CLICK ME!</button>
+    <button className="mybutton" onClick={()=>alert(`TEST`)}>CLICK ME!</button>
     </>
     
   )

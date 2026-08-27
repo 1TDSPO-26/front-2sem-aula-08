@@ -8,5 +8,9 @@
   .myclass {
     @apply bg-blue-500 text-black w-screen flex justify-around;
   }
+
+  .mybutton {
+    @apply bg-blue-500 text-white px-32 py-2 rounded-3xl hover:bg-blue-700;
+  }
 }
 
