@@ -11,7 +11,7 @@ export default function App() {
   const nome: string = "Mateus";
   const sobrenome: string = "Isaque";
   return (
-    <div>
+    <div className="flex flex-col justify-between w-screen h-screen">
       <Cabecalho />
         <Outlet/>
       <Rodape />
