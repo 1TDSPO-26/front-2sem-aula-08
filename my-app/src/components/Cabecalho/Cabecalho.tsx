@@ -1,12 +1,15 @@
-import Botao from "../Botao/Botao"
+import { Link } from "react-router";
 
 export default function Cabecalho() {
 
     return (
         <header className="bg-amber-200 w-screen text-black flex justify-around">
-            <Botao/>
-            <h1 className="minhaClasse">Projeto React</h1>
-            <h2>Autor: Eu</h2>
+            <nav>
+                <ul>
+                    <li><Link to="/">Home</Link></li>
+                    <li><Link to="/produtos">Produtos</Link></li>
+                </ul>
+            </nav>
         </header>
         
     );
