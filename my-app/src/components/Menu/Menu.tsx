@@ -1,21 +1,19 @@
-import React from 'react'
-import { Link } from 'react-router'
-import Botao from "../Botao/Botao"
+import { Link } from "react-router";
 
 export default function Menu() {
-    return (
-        <nav>
-            <ul>
-                <li>
-                    <Link to="/">Home</Link>
-                </li>
-                <li>
-                    <Link to="/produtos">Produtos</Link>
-                </li>
-                <li>
-                    <Link to="/conteudo">Conteudo</Link>
-                </li>
-            </ul>
-        </nav>
-    )
+  return (
+    <nav>
+      <ul className="flex justify-around w-screen text-black">
+        <li>
+          <Link to="/">Home</Link>
+        </li>
+        <li>
+          <Link to="/produtos">Produtos</Link>
+        </li>
+        <li>
+          <Link to="/conteudo">Conteudo</Link>
+        </li>
+      </ul>
+    </nav>
+  );
 }
