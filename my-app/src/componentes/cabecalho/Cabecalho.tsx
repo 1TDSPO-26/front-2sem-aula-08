@@ -1,11 +1,11 @@
-import Botao from "../botao/botao"
+import Menu from "../menu/Menu";
 
-export default function Cabecalho() {
+export default function Cabecalho(){
+
     return(
-        
-        <header className="bg-amber-200 w-max">
-            <Botao/>
-            <h1>Projeto React</h1>
+        <header className="bg-amber-200 w-screen text-black flex justify-around">
+            <Menu />
         </header>
     );
+
 }
