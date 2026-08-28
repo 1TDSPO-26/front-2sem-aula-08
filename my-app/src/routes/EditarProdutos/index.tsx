@@ -1,7 +1,7 @@
-import React from 'react'
-
-export default function index() {
-  return (
-    <div>index</div>
-  )
+export default function EditarProdutos() {
+    return (
+        <main>
+            <h2>EditarProdutos</h2>
+        </main>
+    );
 }

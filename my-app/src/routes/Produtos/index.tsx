@@ -1,7 +1,19 @@
-import React from 'react'
+import { useEffect, useState } from "react";
 
-export default function index() {
-  return (
-    <div>index</div>
-  )
+import { listaDadosTechStore } from "../../data/listaDadosTech";
+
+export default function Produtos() {
+
+  const [dadosTechLista, setDadosTechLista] = useState(listaDadosTechStore);
+  
+  useEffect(() => {
+
+    }, []);
+
+    return (
+        <main>
+            <h2>Produtos</h2>
+        </main>
+    );
 }
+

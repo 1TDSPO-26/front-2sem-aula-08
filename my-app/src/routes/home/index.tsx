@@ -1,5 +1,7 @@
-export default function index() {
-  return (
-    <div>index</div>
-  )
+export default function Home(){
+    return(
+        <main>
+            <h2>Home</h2>
+        </main>
+    );
 }
