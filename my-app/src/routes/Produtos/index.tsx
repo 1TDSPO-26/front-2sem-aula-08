@@ -1,15 +1,12 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import { listaDadosTechStore } from "../../data/listaDadosTech";
 import type { TipoProduto } from "../../types/tipoProduto";
 
 export default function Produtos() {
 
-    const [dadosTechLista, setDadosTechLista] = useState<TipoProduto[]>([]);
+    const [dadosTechLista] = useState<TipoProduto[]>(listaDadosTechStore);
 
-    useEffect(() => {
-        setDadosTechLista(listaDadosTechStore);
-    }, []);
 
     return (
         <main>
