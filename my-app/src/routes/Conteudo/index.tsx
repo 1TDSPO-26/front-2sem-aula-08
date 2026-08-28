@@ -1,4 +1,5 @@
-import Card from "../Card/Card";
+import Card from "../../components/Card/Card";
+
 
 export default function Conteudo() {
   return (
