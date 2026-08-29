@@ -1,5 +1,6 @@
+
 type TipoProps = {
-    title:string
+    title:string;
 }
 
 export default function Card(props:TipoProps) {

@@ -1,9 +1,10 @@
 
-
-export default function Botao(){
-
+export default function Botao() {
+    
     return(
-        <button onClick={()=>alert('TESTE')}>Click</button>
-    );
+        <>
+            <button onClick={()=>alert('TESTE')}>CLICK</button>
 
+        </>
+    );
 }
